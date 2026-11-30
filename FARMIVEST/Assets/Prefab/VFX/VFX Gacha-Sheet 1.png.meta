@@ -1,0 +1,1235 @@
+fileFormatVersion: 2
+guid: 51e5f3f3763e45c43a1755e840a99acd
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6473415369909700151
+    second: VFX Gacha-Sheet 1_0
+  - first:
+      213: 7996757630783302291
+    second: VFX Gacha-Sheet 1_1
+  - first:
+      213: -573641728870240516
+    second: VFX Gacha-Sheet 1_2
+  - first:
+      213: -5851484988941085126
+    second: VFX Gacha-Sheet 1_3
+  - first:
+      213: 2031325798103610985
+    second: VFX Gacha-Sheet 1_4
+  - first:
+      213: -7210944831709693892
+    second: VFX Gacha-Sheet 1_5
+  - first:
+      213: -1217826143270670623
+    second: VFX Gacha-Sheet 1_6
+  - first:
+      213: 4689243322599114013
+    second: VFX Gacha-Sheet 1_7
+  - first:
+      213: 310768921368155785
+    second: VFX Gacha-Sheet 1_8
+  - first:
+      213: 2915124458815416093
+    second: VFX Gacha-Sheet 1_9
+  - first:
+      213: 4480901348141424200
+    second: VFX Gacha-Sheet 1_10
+  - first:
+      213: 5872003685716972689
+    second: VFX Gacha-Sheet 1_11
+  - first:
+      213: 7914405220978804517
+    second: VFX Gacha-Sheet 1_12
+  - first:
+      213: 2466147093117577897
+    second: VFX Gacha-Sheet 1_13
+  - first:
+      213: 8591709333233815440
+    second: VFX Gacha-Sheet 1_14
+  - first:
+      213: 3845474441868090419
+    second: VFX Gacha-Sheet 1_15
+  - first:
+      213: -1328588779517740562
+    second: VFX Gacha-Sheet 1_16
+  - first:
+      213: -4773092680379370716
+    second: VFX Gacha-Sheet 1_17
+  - first:
+      213: -2114171449492641832
+    second: VFX Gacha-Sheet 1_18
+  - first:
+      213: -6963020309710177527
+    second: VFX Gacha-Sheet 1_19
+  - first:
+      213: 4346615102067268732
+    second: VFX Gacha-Sheet 1_20
+  - first:
+      213: 3451874990606318544
+    second: VFX Gacha-Sheet 1_21
+  - first:
+      213: 3988125902724974284
+    second: VFX Gacha-Sheet 1_22
+  - first:
+      213: -2928999254148266743
+    second: VFX Gacha-Sheet 1_23
+  - first:
+      213: -647894489788513188
+    second: VFX Gacha-Sheet 1_24
+  - first:
+      213: 3627309272977389089
+    second: VFX Gacha-Sheet 1_25
+  - first:
+      213: -2234848643919438952
+    second: VFX Gacha-Sheet 1_26
+  - first:
+      213: 4784945001823683337
+    second: VFX Gacha-Sheet 1_27
+  - first:
+      213: -4330131728493830704
+    second: VFX Gacha-Sheet 1_28
+  - first:
+      213: -3106363308550239672
+    second: VFX Gacha-Sheet 1_29
+  - first:
+      213: -1879786775268099540
+    second: VFX Gacha-Sheet 1_30
+  - first:
+      213: 3131445253080944363
+    second: VFX Gacha-Sheet 1_31
+  - first:
+      213: 3461476515830907056
+    second: VFX Gacha-Sheet 1_32
+  - first:
+      213: -3956750008511204864
+    second: VFX Gacha-Sheet 1_33
+  - first:
+      213: -1958540936864180961
+    second: VFX Gacha-Sheet 1_34
+  - first:
+      213: 6957658352373151216
+    second: VFX Gacha-Sheet 1_35
+  - first:
+      213: 5509978353698990701
+    second: VFX Gacha-Sheet 1_36
+  - first:
+      213: 6629223835082836977
+    second: VFX Gacha-Sheet 1_37
+  - first:
+      213: -4608289838054445103
+    second: VFX Gacha-Sheet 1_38
+  - first:
+      213: 7160186906665745059
+    second: VFX Gacha-Sheet 1_39
+  - first:
+      213: 2509712154558293295
+    second: VFX Gacha-Sheet 1_40
+  - first:
+      213: -946286701833364097
+    second: VFX Gacha-Sheet 1_41
+  - first:
+      213: -6705721958325893926
+    second: VFX Gacha-Sheet 1_42
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: VFX Gacha-Sheet 1_0
+      rect:
+        serializedVersion: 2
+        x: 1083
+        y: 122
+        width: 84
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73685073bf036d950800000000000000
+      internalID: 6473415369909700151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX Gacha-Sheet 1_1
+      rect:
+        serializedVersion: 2
+        x: 1833
+        y: 190
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39aabb152b03afe60800000000000000
+      internalID: 7996757630783302291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX Gacha-Sheet 1_2
+      rect:
+        serializedVersion: 2
+        x: 1844
+        y: 172
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfe295a03e30a08f0800000000000000
+      internalID: -573641728870240516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX Gacha-Sheet 1_3
+      rect:
+        serializedVersion: 2
+        x: 1869
+        y: 186
+        width: 12
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a36d2a1b7695bcea0800000000000000
+      internalID: -5851484988941085126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX Gacha-Sheet 1_4
+      rect:
+        serializedVersion: 2
+        x: 1887
+        y: 172
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9667d0b0d08b03c10800000000000000
+      internalID: 2031325798103610985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX Gacha-Sheet 1_5
+      rect:
+        serializedVersion: 2
+        x: 1905
+        y: 190
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c38310b71e39deb90800000000000000
+      internalID: -7210944831709693892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX Gacha-Sheet 1_6
+      rect:
+        serializedVersion: 2
+        x: 2101
+        y: 180
+        width: 23
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1eeea243399691fe0800000000000000
+      internalID: -1217826143270670623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX Gacha-Sheet 1_7
+      rect:
+        serializedVersion: 2
+        x: 2126
+        y: 180
+        width: 23
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1584ec05f9831140800000000000000
+      internalID: 4689243322599114013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX Gacha-Sheet 1_8
+      rect:
+        serializedVersion: 2
+        x: 2331
+        y: 125
+        width: 88
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 986516dffa2105400800000000000000
+      internalID: 310768921368155785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX Gacha-Sheet 1_9
+      rect:
+        serializedVersion: 2
+        x: 847
+        y: 129
+        width: 56
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d17eeb3104a947820800000000000000
+      internalID: 2915124458815416093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX Gacha-Sheet 1_10
+      rect:
+        serializedVersion: 2
+        x: 1343
+        y: 135
+        width: 64
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84ed989090c5f2e30800000000000000
+      internalID: 4480901348141424200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX Gacha-Sheet 1_11
+      rect:
+        serializedVersion: 2
+        x: 1605
+        y: 145
+        width: 40
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 194d1fead3c8d7150800000000000000
+      internalID: 5872003685716972689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX Gacha-Sheet 1_12
+      rect:
+        serializedVersion: 2
+        x: 1835
+        y: 155
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52740fcbd9d95dd60800000000000000
+      internalID: 7914405220978804517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX Gacha-Sheet 1_13
+      rect:
+        serializedVersion: 2
+        x: 1902
+        y: 155
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9aaa22907b3893220800000000000000
+      internalID: 2466147093117577897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX Gacha-Sheet 1_14
+      rect:
+        serializedVersion: 2
+        x: 2084
+        y: 162
+        width: 23
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09f4fc42e12eb3770800000000000000
+      internalID: 8591709333233815440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX Gacha-Sheet 1_15
+      rect:
+        serializedVersion: 2
+        x: 2143
+        y: 162
+        width: 23
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33c146471aedd5530800000000000000
+      internalID: 3845474441868090419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX Gacha-Sheet 1_16
+      rect:
+        serializedVersion: 2
+        x: 2329
+        y: 158
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee976405b87ef8de0800000000000000
+      internalID: -1328588779517740562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX Gacha-Sheet 1_17
+      rect:
+        serializedVersion: 2
+        x: 2414
+        y: 158
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42378f10f7192cdb0800000000000000
+      internalID: -4773092680379370716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX Gacha-Sheet 1_18
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 122
+        width: 30
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d7e7be9444f8a2e0800000000000000
+      internalID: -2114171449492641832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX Gacha-Sheet 1_19
+      rect:
+        serializedVersion: 2
+        x: 2084
+        y: 144
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90bf4e38be16e5f90800000000000000
+      internalID: -6963020309710177527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX Gacha-Sheet 1_20
+      rect:
+        serializedVersion: 2
+        x: 2153
+        y: 144
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7c511ee767425c30800000000000000
+      internalID: 4346615102067268732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX Gacha-Sheet 1_21
+      rect:
+        serializedVersion: 2
+        x: 2387
+        y: 152
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dbf420e30687ef20800000000000000
+      internalID: 3451874990606318544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX Gacha-Sheet 1_22
+      rect:
+        serializedVersion: 2
+        x: 1838
+        y: 132
+        width: 22
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc6c477e06ba85730800000000000000
+      internalID: 3988125902724974284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX Gacha-Sheet 1_23
+      rect:
+        serializedVersion: 2
+        x: 1865
+        y: 110
+        width: 20
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 905cb1562ba1a57d0800000000000000
+      internalID: -2928999254148266743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX Gacha-Sheet 1_24
+      rect:
+        serializedVersion: 2
+        x: 1890
+        y: 132
+        width: 22
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c54093ce4673207f0800000000000000
+      internalID: -647894489788513188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX Gacha-Sheet 1_25
+      rect:
+        serializedVersion: 2
+        x: 2083
+        y: 106
+        width: 29
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1263c42c09ac65230800000000000000
+      internalID: 3627309272977389089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX Gacha-Sheet 1_26
+      rect:
+        serializedVersion: 2
+        x: 2138
+        y: 106
+        width: 29
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89b1b64cff83cf0e0800000000000000
+      internalID: -2234848643919438952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX Gacha-Sheet 1_27
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 84
+        width: 16
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9034b7f902a876240800000000000000
+      internalID: 4784945001823683337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX Gacha-Sheet 1_28
+      rect:
+        serializedVersion: 2
+        x: 1849
+        y: 114
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dd1a7c822848e3c0800000000000000
+      internalID: -4330131728493830704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX Gacha-Sheet 1_29
+      rect:
+        serializedVersion: 2
+        x: 1892
+        y: 114
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84a4e82770bf3e4d0800000000000000
+      internalID: -3106363308550239672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX Gacha-Sheet 1_30
+      rect:
+        serializedVersion: 2
+        x: 2346
+        y: 107
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2afaae23e7a9e5e0800000000000000
+      internalID: -1879786775268099540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX Gacha-Sheet 1_31
+      rect:
+        serializedVersion: 2
+        x: 2397
+        y: 107
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bee0977ddd0257b20800000000000000
+      internalID: 3131445253080944363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX Gacha-Sheet 1_32
+      rect:
+        serializedVersion: 2
+        x: 2083
+        y: 86
+        width: 6
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b0457c2d82a90030800000000000000
+      internalID: 3461476515830907056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX Gacha-Sheet 1_33
+      rect:
+        serializedVersion: 2
+        x: 2096
+        y: 83
+        width: 10
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0027aadb4dcc619c0800000000000000
+      internalID: -3956750008511204864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX Gacha-Sheet 1_34
+      rect:
+        serializedVersion: 2
+        x: 2144
+        y: 83
+        width: 10
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f15562c056dd1d4e0800000000000000
+      internalID: -1958540936864180961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX Gacha-Sheet 1_35
+      rect:
+        serializedVersion: 2
+        x: 2161
+        y: 86
+        width: 6
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f53bb188619e8060800000000000000
+      internalID: 6957658352373151216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX Gacha-Sheet 1_36
+      rect:
+        serializedVersion: 2
+        x: 2333
+        y: 100
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6ae15c9e10677c40800000000000000
+      internalID: 5509978353698990701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX Gacha-Sheet 1_37
+      rect:
+        serializedVersion: 2
+        x: 2411
+        y: 100
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fb4aa274fbbffb50800000000000000
+      internalID: 6629223835082836977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX Gacha-Sheet 1_38
+      rect:
+        serializedVersion: 2
+        x: 2105
+        y: 65
+        width: 7
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dfe8bcdec01c00c0800000000000000
+      internalID: -4608289838054445103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX Gacha-Sheet 1_39
+      rect:
+        serializedVersion: 2
+        x: 2138
+        y: 65
+        width: 7
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3aaf6392e081e5360800000000000000
+      internalID: 7160186906665745059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX Gacha-Sheet 1_40
+      rect:
+        serializedVersion: 2
+        x: 2356
+        y: 81
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f256de458e944d220800000000000000
+      internalID: 2509712154558293295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX Gacha-Sheet 1_41
+      rect:
+        serializedVersion: 2
+        x: 2388
+        y: 81
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7ddb81224d1ed2f0800000000000000
+      internalID: -946286701833364097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX Gacha-Sheet 1_42
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 33
+        width: 10
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad4c277486d70f2a0800000000000000
+      internalID: -6705721958325893926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      VFX Gacha-Sheet 1_0: 6473415369909700151
+      VFX Gacha-Sheet 1_1: 7996757630783302291
+      VFX Gacha-Sheet 1_10: 4480901348141424200
+      VFX Gacha-Sheet 1_11: 5872003685716972689
+      VFX Gacha-Sheet 1_12: 7914405220978804517
+      VFX Gacha-Sheet 1_13: 2466147093117577897
+      VFX Gacha-Sheet 1_14: 8591709333233815440
+      VFX Gacha-Sheet 1_15: 3845474441868090419
+      VFX Gacha-Sheet 1_16: -1328588779517740562
+      VFX Gacha-Sheet 1_17: -4773092680379370716
+      VFX Gacha-Sheet 1_18: -2114171449492641832
+      VFX Gacha-Sheet 1_19: -6963020309710177527
+      VFX Gacha-Sheet 1_2: -573641728870240516
+      VFX Gacha-Sheet 1_20: 4346615102067268732
+      VFX Gacha-Sheet 1_21: 3451874990606318544
+      VFX Gacha-Sheet 1_22: 3988125902724974284
+      VFX Gacha-Sheet 1_23: -2928999254148266743
+      VFX Gacha-Sheet 1_24: -647894489788513188
+      VFX Gacha-Sheet 1_25: 3627309272977389089
+      VFX Gacha-Sheet 1_26: -2234848643919438952
+      VFX Gacha-Sheet 1_27: 4784945001823683337
+      VFX Gacha-Sheet 1_28: -4330131728493830704
+      VFX Gacha-Sheet 1_29: -3106363308550239672
+      VFX Gacha-Sheet 1_3: -5851484988941085126
+      VFX Gacha-Sheet 1_30: -1879786775268099540
+      VFX Gacha-Sheet 1_31: 3131445253080944363
+      VFX Gacha-Sheet 1_32: 3461476515830907056
+      VFX Gacha-Sheet 1_33: -3956750008511204864
+      VFX Gacha-Sheet 1_34: -1958540936864180961
+      VFX Gacha-Sheet 1_35: 6957658352373151216
+      VFX Gacha-Sheet 1_36: 5509978353698990701
+      VFX Gacha-Sheet 1_37: 6629223835082836977
+      VFX Gacha-Sheet 1_38: -4608289838054445103
+      VFX Gacha-Sheet 1_39: 7160186906665745059
+      VFX Gacha-Sheet 1_4: 2031325798103610985
+      VFX Gacha-Sheet 1_40: 2509712154558293295
+      VFX Gacha-Sheet 1_41: -946286701833364097
+      VFX Gacha-Sheet 1_42: -6705721958325893926
+      VFX Gacha-Sheet 1_5: -7210944831709693892
+      VFX Gacha-Sheet 1_6: -1217826143270670623
+      VFX Gacha-Sheet 1_7: 4689243322599114013
+      VFX Gacha-Sheet 1_8: 310768921368155785
+      VFX Gacha-Sheet 1_9: 2915124458815416093
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
