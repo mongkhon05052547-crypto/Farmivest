@@ -238,4 +238,16 @@ public class ToolsController : MonoBehaviour
         amountHpPotion += _input;
         UpdateHpPotionText();
     }
+
+
+    public void SetUpTest()
+    {
+        AddLifeWater(999999);
+        AddKillBug(999999);
+        AddAntiPoison(999999);
+        AddMusic(999999);
+        AddAntiReverse(999999);
+        AddGlassShow(999999);
+        AddHpPotion(999999);
+    }
 }

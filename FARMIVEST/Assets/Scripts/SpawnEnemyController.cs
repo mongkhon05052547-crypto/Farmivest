@@ -2,15 +2,24 @@ using UnityEngine;
 
 public class SpawnEnemyController : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    [SerializeField] GameObject[] positionSpawnEnemy;
+    [SerializeField] GameObject enemyPrefab;
+    [SerializeField] int countHaveEnemy;
+
+    public void SpawnMonster()
     {
-        
+        Instantiate(enemyPrefab,
+        positionSpawnEnemy[Random.Range(0, positionSpawnEnemy.Length)].transform.position,
+        enemyPrefab.transform.rotation);
+        countHaveEnemy++;
     }
 
-    // Update is called once per frame
-    void Update()
+    public void CallEnemyDie()
     {
-        
+        countHaveEnemy--;
+        if (countHaveEnemy == 0)
+        {
+            
+        }
     }
 }

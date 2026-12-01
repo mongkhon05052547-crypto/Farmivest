@@ -18,6 +18,9 @@ public class PlantDataController : MonoBehaviour
     [SerializeField] TMP_Text hpText;
     [SerializeField] TMP_Text expText;
     [SerializeField] TMP_Text descriptionText;
+
+    [Header("Imprint")]
+    [SerializeField] GameObject imprintPanal;
     [SerializeField] TMP_Text imprintPointText;
     [SerializeField] TMP_Text imprintQuest1Text;
     [SerializeField] public GameObject lineOffImprintQuest1;
@@ -208,9 +211,11 @@ public class PlantDataController : MonoBehaviour
     {
         if (GameManager.Instance.currentPlotSelect.imprintQusets[0] == ImprintQusets.None)
         {
+            imprintPanal.SetActive(false);
             imprintQuest1Text.gameObject.SetActive(false);
             return;
         }
+        imprintPanal.SetActive(true);
         imprintQuest1Text.gameObject.SetActive(true);
         imprintQuest1Text.text = $"{GameManager.Instance.currentPlotSelect.imprintQusets[0]} + 10p";
     }

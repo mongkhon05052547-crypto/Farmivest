@@ -47,7 +47,7 @@ public class StartGameSctionControll : MonoBehaviour
     private void OnClickskipCutscenes()
     {
         OffAllPanal();
-        GameManager.Instance.StarterPack();
+        GameManager.Instance.StartGame();
     }
 
     void OffAllPanal()

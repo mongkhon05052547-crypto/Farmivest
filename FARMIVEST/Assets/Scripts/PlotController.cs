@@ -93,18 +93,45 @@ public class PlotController : MonoBehaviour, IPointerDownHandler, IPointerUpHand
     #region PlantSeed
     public void PlantSeed(int _seedTier)
     {
+        ResetStatToZoro();
         havePlant = true;
         plantShow.sprite = GameManager.Instance.plantLV123List[0];
         tier = _seedTier;
         state = 1;
+        canShowStatus = false;
         UpdateMaxExp();
         int _rndPlantIndex = Random.Range(0, GameManager.Instance.plantDataCtr.allPlantDatas.Length);
         plantData = GameManager.Instance.plantDataCtr.allPlantDatas[_rndPlantIndex];
+        if (tier > 1)
+        {
+            GameManager.Instance.plantDataCtr.lineOffImprintQuest1.SetActive(false);
+            canDoimprintQusets[0] = true;
+            imprintQusets[0] = ImprintQusets.LifeWater;
+        }
+
         if (GameManager.Instance.currentPlotSelect == this)
         {
             GameManager.Instance.plantDataCtr.UpdateAllPlantDataText();
         }
         maxlifeWaterStack = _seedTier * 3;
+    }
+
+    void ResetStatToZoro()
+    {
+        plantData = null;
+        tier = 0;
+        state = 0;
+        currentHp = 0;
+        maxHp = 0;
+        currentExp = 0;
+        maxExp = 0;
+        for (int i = 0; i < imprintQusets.Length; i++)
+        {
+            imprintQusets[i] = ImprintQusets.None;
+        }
+        currentLifeWaterStack = 0;
+        countLifeWaterStack = 0;
+        maxlifeWaterStack = 0;
     }
     #endregion
 
@@ -191,9 +218,13 @@ public class PlotController : MonoBehaviour, IPointerDownHandler, IPointerUpHand
         currentHp = maxHp;
         currentExp = 0;
         maxExp = 100 * tier;
+        if (state > 1 && tier > 1)
+        {
+            imprintPoint += 10;
+        }
     }
     #endregion
-    
+
     #region Imprint
     void RndImprintQusets()
     {

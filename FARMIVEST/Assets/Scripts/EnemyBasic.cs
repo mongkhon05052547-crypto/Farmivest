@@ -36,7 +36,7 @@ public class EnemyBasic : MonoBehaviour, IPointerDownHandler
     void GetPlotTarget()
     {
         List<PlotController> _pltC = new List<PlotController>();
-        for (int i = 0; i < GameManager.Instance.allPlot.Length; i++)
+        for (int i = 0; i < GameManager.Instance.allPlot.Count; i++)
         {
             if (GameManager.Instance.allPlot[i].havePlant == true)
             {
@@ -132,7 +132,7 @@ public class EnemyBasic : MonoBehaviour, IPointerDownHandler
     {
         anim.SetTrigger("Die");
         yield return new WaitForSeconds(dieAnimation);
-        GameManager.Instance.houseCtr.CallEnemyDie();
+        GameManager.Instance.spawnEnCtr.CallEnemyDie();
         Destroy(this.gameObject);
     }
 

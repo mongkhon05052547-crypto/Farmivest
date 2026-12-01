@@ -1,18 +1,39 @@
-using System;
+using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
 
+public enum StateGif
+{
+    Plant, Harvest, CreateWater, KillEnemy
+}
+
 public class HowToPlayController : MonoBehaviour
 {
+    [Header("ShowGif")]
     [SerializeField] Button openHowToPlayBtn;
     [SerializeField] Button closeHowToPlayBtn;
     [SerializeField] GameObject howToPlayPanal;
+    [Header("ShowGif")]
     [SerializeField] Button killEnemyBtn;
-    [SerializeField] GameObject killEnemyPanal;
+    [TextArea(0, 10)]
+    [SerializeField] string killEnemyDes;
+    [Header("ShowGif")]
     [SerializeField] Button createWateLiftBtn;
-    [SerializeField] GameObject createWateLiftPanal;
+    [TextArea(0, 10)]
+    [SerializeField] string createWateLiftDes;
+    [Header("ShowGif")]
     [SerializeField] Button havestPlantBtn;
-    [SerializeField] GameObject havestPlantPanal;
+    [TextArea(0, 10)]
+    [SerializeField] string havestPlantDes;
+    [Header("ShowGif")]
+    [SerializeField] Button plantBtn;
+    [TextArea(0, 10)]
+    [SerializeField] string plantDes;
+
+    [Header("ShowGif")]
+    [SerializeField] GameObject panalShowGif;
+    [SerializeField] Animator animShowGif;
+    [SerializeField] TMP_Text descriptionText;
 
     bool inGuide;
 
@@ -23,30 +44,42 @@ public class HowToPlayController : MonoBehaviour
         killEnemyBtn.onClick.AddListener(OpenKillEnemyPanal);
         createWateLiftBtn.onClick.AddListener(OpenCreateWateLiftPanal);
         havestPlantBtn.onClick.AddListener(OpenHavestPlantPanal);
+        plantBtn.onClick.AddListener(OpenPlantPanal);
     }
 
-    private void OpenHavestPlantPanal()
+    public void OpenGifShow(StateGif _state)
     {
         inGuide = true;
         OffAllPanal();
-        havestPlantPanal.SetActive(true);
+        panalShowGif.SetActive(true);
+        animShowGif.SetTrigger(_state.ToString());
     }
 
-    private void OpenCreateWateLiftPanal()
+    public void OpenHavestPlantPanal()
     {
-        inGuide = true;
-        OffAllPanal();
-        createWateLiftPanal.SetActive(true);
+        descriptionText.text = havestPlantDes;
+        OpenGifShow(StateGif.Harvest);
     }
 
-    private void OpenKillEnemyPanal()
+    public void OpenCreateWateLiftPanal()
     {
-        inGuide = true;
-        OffAllPanal();
-        killEnemyPanal.SetActive(true);
+        descriptionText.text = createWateLiftDes;
+        OpenGifShow(StateGif.CreateWater);
     }
 
-    private void ClosePanal()
+    public void OpenKillEnemyPanal()
+    {
+        descriptionText.text = killEnemyDes;
+        OpenGifShow(StateGif.KillEnemy);
+    }
+
+    public void OpenPlantPanal()
+    {
+        descriptionText.text = plantDes;
+        OpenGifShow(StateGif.Plant);
+    }
+
+    public void ClosePanal()
     {
         OffAllPanal();
         if (inGuide == true)
@@ -62,15 +95,13 @@ public class HowToPlayController : MonoBehaviour
 
     }
 
-    private void OpenPanal()
+    public void OpenPanal()
     {
         howToPlayPanal.SetActive(true);
     }
 
     void OffAllPanal()
     {
-        killEnemyPanal.SetActive(false);
-        createWateLiftPanal.SetActive(false);
-        havestPlantPanal.SetActive(false);
+        panalShowGif.SetActive(false);
     }
 }

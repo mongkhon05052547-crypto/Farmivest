@@ -1,4 +1,5 @@
 using System.Collections;
+using System.Collections.Generic;
 using TMPro;
 using Unity.Cinemachine;
 using UnityEngine;
@@ -7,6 +8,11 @@ using UnityEngine.UI;
 public enum ImprintQusets
 {
     None, LifeWater, KillBug, AntiPoison, PlayMusic, AntiReverse, HpPotion
+}
+
+public enum MainUiState
+{
+    MainGamePlay, DataInPlot, Planding
 }
 
 public class GameManager : MonoBehaviour
@@ -18,13 +24,18 @@ public class GameManager : MonoBehaviour
     public HouseController houseCtr;
     public ShopController shopCtr;
     public HarvestController harvestCtr;
+    public HowToPlayController howToplayCtr;
+    public EventStarterHowToPlayEventController eventStarterCtr;
+    public SpawnEnemyController spawnEnCtr;
+    public SetUpPlotInStartRoundController plandingCtrl;
 
     [Header("CinemachineCamera")]
     [SerializeField] CinemachineCamera vcamMain;
     [SerializeField] CinemachineCamera vcamZoom;
     [Header("UiZone")]
-    public GameObject mainGamePlayUiPanal;
+    [SerializeField] GameObject mainGamePlayUiPanal;
     [SerializeField] GameObject dataInPlotPanal;
+    [SerializeField] GameObject plandingStatePabal;
     [Header("UiConfirmHavest")]
     public GameObject panalConfirmHavestObj;
     public Button confirmHavestBtn;
@@ -33,7 +44,7 @@ public class GameManager : MonoBehaviour
     [Header("PlotAndSeed")]
     public Sprite[] seedLV123List;
     public Sprite[] plantLV123List;
-    public PlotController[] allPlot;
+    public List<PlotController> allPlot;
     public PlotController currentPlotSelect;
 
     [Header("Warning")]
@@ -63,7 +74,7 @@ public class GameManager : MonoBehaviour
         vcamMain.gameObject.SetActive(true);
         currentPlotSelect = null;
         dataInPlotPanal.SetActive(false);
-        mainGamePlayUiPanal.SetActive(true);
+        StartCoroutine(DelayOpenUiDataInPlot(false));
     }
 
     public void ZoomToPlot(GameObject _targetZoom)
@@ -73,13 +84,20 @@ public class GameManager : MonoBehaviour
         vcamZoom.Target.TrackingTarget = _targetZoom.transform;
         mainGamePlayUiPanal.SetActive(false);
 
-        StartCoroutine(DelayOpenUiDataInPlot());
+        StartCoroutine(DelayOpenUiDataInPlot(true));
     }
 
-    IEnumerator DelayOpenUiDataInPlot()
+    IEnumerator DelayOpenUiDataInPlot(bool _input)
     {
         yield return new WaitForSeconds(0.7f);
-        dataInPlotPanal.SetActive(true);
+        if (_input)
+        {
+            dataInPlotPanal.SetActive(true);
+        }
+        else
+        {
+            mainGamePlayUiPanal.SetActive(true);
+        }
     }
 
     void OffAllCam()
@@ -105,19 +123,9 @@ public class GameManager : MonoBehaviour
         coWaring = null;
     }
 
-
-    [ContextMenu("Get All Plots")]
-    void GetAllPlots()
+    public void StartGame()
     {
-        allPlot = FindObjectsByType<PlotController>(FindObjectsSortMode.None);
-    }
-
-    public void StarterPack()
-    {
-        plantDataCtr.AddSeed(SeedTier.Tier1);
-        plantDataCtr.AddSeed(SeedTier.Tier1);
-        plantDataCtr.AddSeed(SeedTier.Tier1);
-        toolsCtr.AddLifeWater(3);
+        plandingCtrl.StartPlandingState();
     }
 
     void ConfirmHavest(bool _valu)
@@ -129,10 +137,10 @@ public class GameManager : MonoBehaviour
             currentPlotSelect.plantShow.transform.localRotation);
             _plantShow.transform.localScale = new Vector3(1, 1, 1);
             harvestCtr.AddPointHavest(currentPlotSelect.GetRealPointHavest());
+            currentPlotSelect.plantShow.sprite = null;
+            currentPlotSelect.havePlant = false;
         }
         currentPlotSelect.ResetPlantPosition();
-        currentPlotSelect.plantShow.sprite = null;
-        currentPlotSelect.havePlant = false;
         currentPlotSelect = null;
     }
 
@@ -140,4 +148,74 @@ public class GameManager : MonoBehaviour
     {
         return System.Array.IndexOf(System.Enum.GetValues(typeof(SeedTier)), _tier);
     }
+
+    public SeedTier ChangeIntToSeedTier(int _input)
+    {
+        SeedTier tier = SeedTier.Tier1;
+        switch (_input)
+        {
+            case 2:
+                tier = SeedTier.Tier2;
+                break;
+            case 3:
+                tier = SeedTier.Tier3;
+                break;
+        }
+        return tier;
+    }
+
+
+    public void ChangeMainUiPanal(MainUiState _state)
+    {
+        ResetUiZone();
+        switch (_state)
+        {
+            case MainUiState.MainGamePlay:
+                mainGamePlayUiPanal.SetActive(true);
+                break;
+            case MainUiState.DataInPlot:
+                plandingStatePabal.SetActive(true);
+                break;
+            case MainUiState.Planding:
+                plandingStatePabal.SetActive(true);
+                break;
+        }
+    }
+    public void ResetUiZone()
+    {
+        mainGamePlayUiPanal.SetActive(false);
+        plandingStatePabal.SetActive(false);
+        plandingStatePabal.SetActive(false);
+    }
+
+    #region SetPlot
+    [Header("SetPlot")]
+    public GameObject nodeAllPlot;
+    public int maxColumn = 5;
+    public float stPosiX = -5;
+    public float stPosiY = 0.5f;
+    public float xMove = 2;
+    public float yMove = -1.5f;
+    [ContextMenu("SetAllPlotInFrom")]
+    void SetPlotInFrom()
+    {
+        int _c = nodeAllPlot.transform.childCount;
+        allPlot.Clear();
+        float _pointX = stPosiX;
+        float _pointY = stPosiY;
+        int _cCo = 0;
+        for (int i = 0; i < _c; i++)
+        {
+            allPlot.Add(nodeAllPlot.transform.GetChild(i).GetComponent<PlotController>());
+            allPlot[i].transform.position = new Vector3(_pointX, _pointY, 0);
+            _pointX += xMove;
+            _cCo = (_cCo + 1) % maxColumn;
+            if (_cCo == 0)
+            {
+                _pointX = stPosiX;
+                _pointY += yMove;
+            }
+        }
+    }
+    #endregion
 }
