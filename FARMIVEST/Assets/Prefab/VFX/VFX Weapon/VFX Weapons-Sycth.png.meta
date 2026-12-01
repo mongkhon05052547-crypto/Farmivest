@@ -1,0 +1,403 @@
+fileFormatVersion: 2
+guid: 141ce013e66ea234fa22007ca1a1fef5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1296629450602125747
+    second: VFX Weapons-Sycth_0
+  - first:
+      213: 4952150635399244978
+    second: VFX Weapons-Sycth_1
+  - first:
+      213: -4181569300852169591
+    second: VFX Weapons-Sycth_2
+  - first:
+      213: -5089171466211650288
+    second: VFX Weapons-Sycth_3
+  - first:
+      213: 3796568542045948558
+    second: VFX Weapons-Sycth_4
+  - first:
+      213: -1974061079621229304
+    second: VFX Weapons-Sycth_5
+  - first:
+      213: 818897881504425938
+    second: VFX Weapons-Sycth_6
+  - first:
+      213: 3606037471022132934
+    second: VFX Weapons-Sycth_7
+  - first:
+      213: -1393055088602047871
+    second: VFX Weapons-Sycth_8
+  - first:
+      213: -1263869065150678030
+    second: VFX Weapons-Sycth_9
+  - first:
+      213: 5021728329498254028
+    second: VFX Weapons-Sycth_10
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: VFX Weapons-Sycth_0
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 76
+        width: 109
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d46ec8f6262710ee0800000000000000
+      internalID: -1296629450602125747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX Weapons-Sycth_1
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 70
+        width: 169
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bc6239e3c299b440800000000000000
+      internalID: 4952150635399244978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX Weapons-Sycth_2
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 43
+        width: 145
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 984270330e418f5c0800000000000000
+      internalID: -4181569300852169591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX Weapons-Sycth_3
+      rect:
+        serializedVersion: 2
+        x: 1036
+        y: 9
+        width: 197
+        height: 208
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 015966bd381af59b0800000000000000
+      internalID: -5089171466211650288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX Weapons-Sycth_4
+      rect:
+        serializedVersion: 2
+        x: 1125
+        y: 183
+        width: 15
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8a421259fe10b430800000000000000
+      internalID: 3796568542045948558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX Weapons-Sycth_5
+      rect:
+        serializedVersion: 2
+        x: 1775
+        y: 87
+        width: 50
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 805a04838e9ba94e0800000000000000
+      internalID: -1974061079621229304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX Weapons-Sycth_6
+      rect:
+        serializedVersion: 2
+        x: 2024
+        y: 138
+        width: 82
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d72466d84f4d5b00800000000000000
+      internalID: 818897881504425938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX Weapons-Sycth_7
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 49
+        width: 39
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cea50b69f73b0230800000000000000
+      internalID: 3606037471022132934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX Weapons-Sycth_8
+      rect:
+        serializedVersion: 2
+        x: 1275
+        y: 10
+        width: 174
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18a135317cfdaace0800000000000000
+      internalID: -1393055088602047871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX Weapons-Sycth_9
+      rect:
+        serializedVersion: 2
+        x: 1524
+        y: 70
+        width: 50
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fbb61118c5d57ee0800000000000000
+      internalID: -1263869065150678030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX Weapons-Sycth_10
+      rect:
+        serializedVersion: 2
+        x: 1568
+        y: 56
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cca52463f43c0b540800000000000000
+      internalID: 5021728329498254028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      VFX Weapons-Sycth_0: -1296629450602125747
+      VFX Weapons-Sycth_1: 4952150635399244978
+      VFX Weapons-Sycth_10: 5021728329498254028
+      VFX Weapons-Sycth_2: -4181569300852169591
+      VFX Weapons-Sycth_3: -5089171466211650288
+      VFX Weapons-Sycth_4: 3796568542045948558
+      VFX Weapons-Sycth_5: -1974061079621229304
+      VFX Weapons-Sycth_6: 818897881504425938
+      VFX Weapons-Sycth_7: 3606037471022132934
+      VFX Weapons-Sycth_8: -1393055088602047871
+      VFX Weapons-Sycth_9: -1263869065150678030
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
