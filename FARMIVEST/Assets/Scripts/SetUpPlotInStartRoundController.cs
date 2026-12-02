@@ -1,5 +1,6 @@
 using System.Collections;
 using System.Collections.Generic;
+using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -25,6 +26,10 @@ public class SetUpPlotInStartRoundController : MonoBehaviour
     [SerializeField] int countAddSeed = 0;
     [SerializeField] int stepUpSeedTire = 6;
 
+    [Header("TitleQ")]
+    [SerializeField] GameObject titleQuestPanal;
+    [SerializeField] TMP_Text countSeedHave;
+
     void Awake()
     {
         getRndSeedBtn.onClick.AddListener(OnClickGetSeed);
@@ -33,6 +38,8 @@ public class SetUpPlotInStartRoundController : MonoBehaviour
     public void StartPlandingState()
     {
         GameManager.Instance.ChangeMainUiPanal(MainUiState.Planding);
+        rndSeed_Panal.SetActive(true);
+        GameManager.Instance.enemyCanMove = false;
     }
 
     void OnClickGetSeed()
@@ -42,6 +49,7 @@ public class SetUpPlotInStartRoundController : MonoBehaviour
 
     IEnumerator ProgressShowReceiveSeed()
     {
+        rndSeed_Panal.SetActive(false);
         showReceiveSeed.SetActive(true);
         if (countLvGame > maxSeedLv.Length - 1)
         {
@@ -87,7 +95,14 @@ public class SetUpPlotInStartRoundController : MonoBehaviour
         }
         yield return new WaitForSeconds(delayShowReceiveSeed);
         showReceiveSeed.SetActive(false);
-        rndSeed_Panal.SetActive(true);
+        titleQuestPanal.SetActive(true);
+        UpdatePlandingSeedHave();
+        GameManager.Instance.OpentAllPlot();
+    }
+
+    public void UpdatePlandingSeedHave()
+    {
+        countSeedHave.text = "x " + GameManager.Instance.plantDataCtr.GetCurrentNowHaveSeed().ToString();
     }
 
     [ContextMenu("AddIconSeedShowObj")]

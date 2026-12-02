@@ -53,6 +53,7 @@ public class GameManager : MonoBehaviour
     [SerializeField] TMP_Text warningText;
 
     public bool canPlant;
+    public bool enemyCanMove;
     void Awake()
     {
         if (Instance == null)
@@ -139,6 +140,19 @@ public class GameManager : MonoBehaviour
             harvestCtr.AddPointHavest(currentPlotSelect.GetRealPointHavest());
             currentPlotSelect.plantShow.sprite = null;
             currentPlotSelect.havePlant = false;
+            bool _havePlant = false;
+            for (int i = 0; i < allPlot.Count; i++)
+            {
+                if (allPlot[i].havePlant)
+                {
+                    _havePlant = true;
+                    break;
+                }
+            }
+            if (!_havePlant)
+            {
+                plandingCtrl.StartPlandingState();
+            }
         }
         currentPlotSelect.ResetPlantPosition();
         currentPlotSelect = null;
@@ -186,6 +200,36 @@ public class GameManager : MonoBehaviour
         mainGamePlayUiPanal.SetActive(false);
         plandingStatePabal.SetActive(false);
         plandingStatePabal.SetActive(false);
+    }
+
+    public void OpentAllPlot()
+    {
+        for (int i = 0; i < allPlot.Count; i++)
+        {
+            allPlot[i].gameObject.SetActive(true);
+        }
+    }
+
+    public void OpentPlotHavePlants()
+    {
+        for (int i = 0; i < allPlot.Count; i++)
+        {
+            if (allPlot[i].havePlant)
+            {
+                allPlot[i].gameObject.SetActive(true);
+            }
+            else
+            {
+                allPlot[i].gameObject.SetActive(false);
+            }
+        }
+    }
+
+    public void StartGamePlayAfterPlanding()
+    {
+        ChangeMainUiPanal(MainUiState.MainGamePlay);
+        OpentPlotHavePlants();
+        enemyCanMove = true;
     }
 
     #region SetPlot

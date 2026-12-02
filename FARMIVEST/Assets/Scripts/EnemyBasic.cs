@@ -84,7 +84,10 @@ public class EnemyBasic : MonoBehaviour, IPointerDownHandler
             }
             _distan = Vector3.Distance(transform.position, target.transform.position);
             float _step = speedMove * Time.deltaTime;
-            transform.position = Vector3.MoveTowards(transform.position, target.transform.position, _step);
+            if (GameManager.Instance.enemyCanMove)
+            {
+                transform.position = Vector3.MoveTowards(transform.position, target.transform.position, _step);
+            }
             yield return null;
         }
         StartCoroutine(LoopAttack());
@@ -133,6 +136,7 @@ public class EnemyBasic : MonoBehaviour, IPointerDownHandler
         anim.SetTrigger("Die");
         yield return new WaitForSeconds(dieAnimation);
         GameManager.Instance.spawnEnCtr.CallEnemyDie();
+        GameManager.Instance.toolsCtr.AddLifeWater(1);
         Destroy(this.gameObject);
     }
 

@@ -114,6 +114,7 @@ public class PlotController : MonoBehaviour, IPointerDownHandler, IPointerUpHand
             GameManager.Instance.plantDataCtr.UpdateAllPlantDataText();
         }
         maxlifeWaterStack = _seedTier * 3;
+        GameManager.Instance.plandingCtrl.UpdatePlandingSeedHave();
     }
 
     void ResetStatToZoro()
@@ -218,6 +219,7 @@ public class PlotController : MonoBehaviour, IPointerDownHandler, IPointerUpHand
         currentHp = maxHp;
         currentExp = 0;
         maxExp = 100 * tier;
+        GameManager.Instance.spawnEnCtr.RegisterEnemy(maxExp);
         if (state > 1 && tier > 1)
         {
             imprintPoint += 10;

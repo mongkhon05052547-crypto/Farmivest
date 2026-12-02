@@ -136,6 +136,10 @@ public class PlantDataController : MonoBehaviour
                 seedListBtn[i].gameObject.SetActive(false);
                 haveSeedTier[i] = 0;
                 seedIconList[i].sprite = GameManager.Instance.seedLV123List[0];
+                if (GetCurrentNowHaveSeed() == 0)
+                {
+                    GameManager.Instance.StartGamePlayAfterPlanding();
+                }
                 return;
             }
         }
@@ -242,4 +246,17 @@ public class PlantDataController : MonoBehaviour
         imprintQuest3Text.text = $"{GameManager.Instance.currentPlotSelect.imprintQusets[2]}  + 10p";
     }
     #endregion
+
+    public int GetCurrentNowHaveSeed()
+    {
+        int _countHave = 0;
+        for (int i = 0; i < haveSeedTier.Length; i++)
+        {
+            if (haveSeedTier[i] > 0)
+            {
+                _countHave++;
+            }
+        }
+        return _countHave;
+    }
 }
