@@ -39,6 +39,7 @@ public class SetUpPlotInStartRoundController : MonoBehaviour
     {
         GameManager.Instance.ChangeMainUiPanal(MainUiState.Planding);
         rndSeed_Panal.SetActive(true);
+        titleQuestPanal.SetActive(false);
         GameManager.Instance.enemyCanMove = false;
     }
 

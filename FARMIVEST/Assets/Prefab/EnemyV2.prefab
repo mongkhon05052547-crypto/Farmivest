@@ -72,7 +72,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EnemyBasic
   anim: {fileID: 2318497430240213811}
   dieAnimation: 1
-  maxHp: 10
+  maxHp: 4
   currentHp: 0
   speedMove: 1
   stopDistan: 0.5
@@ -126,7 +126,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: -199499103
-  m_SortingLayer: 3
+  m_SortingLayer: 4
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -7273079505697984561, guid: 4a54e8ac37d791d43adde52e2148af13, type: 3}
@@ -255,7 +255,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: -1559928919
-  m_SortingLayer: 4
+  m_SortingLayer: 5
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 5670624235394713127, guid: 1d30d8d4bd9fff24283ac40c018cb0da, type: 3}

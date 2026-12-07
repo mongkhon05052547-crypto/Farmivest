@@ -32,15 +32,18 @@ public class GameManager : MonoBehaviour
     [Header("CinemachineCamera")]
     [SerializeField] CinemachineCamera vcamMain;
     [SerializeField] CinemachineCamera vcamZoom;
+
     [Header("UiZone")]
     [SerializeField] GameObject mainGamePlayUiPanal;
     [SerializeField] GameObject dataInPlotPanal;
     [SerializeField] GameObject plandingStatePabal;
+
     [Header("UiConfirmHavest")]
     public GameObject panalConfirmHavestObj;
     public Button confirmHavestBtn;
     public Button notConfirmHavestBtn;
     public bool confirmHavest;
+
     [Header("PlotAndSeed")]
     public Sprite[] seedLV123List;
     public Sprite[] plantLV123List;
@@ -83,8 +86,7 @@ public class GameManager : MonoBehaviour
         OffAllCam();
         vcamZoom.gameObject.SetActive(true);
         vcamZoom.Target.TrackingTarget = _targetZoom.transform;
-        mainGamePlayUiPanal.SetActive(false);
-
+        ResetUiZone();
         StartCoroutine(DelayOpenUiDataInPlot(true));
     }
 
@@ -93,7 +95,7 @@ public class GameManager : MonoBehaviour
         yield return new WaitForSeconds(0.7f);
         if (_input)
         {
-            dataInPlotPanal.SetActive(true);
+            ChangeMainUiPanal(MainUiState.DataInPlot);
         }
         else
         {
@@ -178,23 +180,23 @@ public class GameManager : MonoBehaviour
         return tier;
     }
 
-
     public void ChangeMainUiPanal(MainUiState _state)
     {
         ResetUiZone();
         switch (_state)
         {
             case MainUiState.MainGamePlay:
-                mainGamePlayUiPanal.SetActive(true);
+                ReturnToMainCam();
                 break;
             case MainUiState.DataInPlot:
-                plandingStatePabal.SetActive(true);
+                dataInPlotPanal.SetActive(true);
                 break;
             case MainUiState.Planding:
                 plandingStatePabal.SetActive(true);
                 break;
         }
     }
+
     public void ResetUiZone()
     {
         mainGamePlayUiPanal.SetActive(false);

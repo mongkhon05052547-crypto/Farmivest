@@ -26,7 +26,6 @@ public class StartGameSctionControll : MonoBehaviour
     {
         OffAllPanal();
         cutscenesPanal.SetActive(true);
-        GameManager.Instance.ReturnToMainCam();
     }
 
     private void OnClickContinueGame()
