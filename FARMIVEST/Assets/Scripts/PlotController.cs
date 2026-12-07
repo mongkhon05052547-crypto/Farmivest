@@ -296,7 +296,7 @@ public class PlotController : MonoBehaviour, IPointerDownHandler, IPointerUpHand
 
     IEnumerator CountDelayHoldHavest()
     {
-        yield return new WaitForSeconds(0.5f);
+        yield return new WaitForSeconds(0.1f);
         onHoldHavest = true;
         GameManager.Instance.currentPlotSelect = this;
         if (state != 4)

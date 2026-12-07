@@ -102,7 +102,7 @@ GameObject:
   - component: {fileID: 1824281125614420683}
   - component: {fileID: 7219907572443549491}
   - component: {fileID: 8164679987388126510}
-  - component: {fileID: 1013726286893276056}
+  - component: {fileID: 2511079348958372664}
   m_Layer: 0
   m_Name: Plant
   m_TagString: Untagged
@@ -179,7 +179,7 @@ SpriteRenderer:
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
-  m_Size: {x: 1.32, y: 1.32}
+  m_Size: {x: 1.4, y: 1.4}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 0
@@ -206,8 +206,8 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
---- !u!58 &1013726286893276056
-CircleCollider2D:
+--- !u!70 &2511079348958372664
+CapsuleCollider2D:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -226,10 +226,10 @@ CircleCollider2D:
   m_LayerOverridePriority: 0
   m_ForceSendLayers:
     serializedVersion: 2
-    m_Bits: 4294967295
+    m_Bits: 0
   m_ForceReceiveLayers:
     serializedVersion: 2
-    m_Bits: 4294967295
+    m_Bits: 0
   m_ContactCaptureLayers:
     serializedVersion: 2
     m_Bits: 128
@@ -240,8 +240,9 @@ CircleCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0.65999997}
-  m_Radius: 0.65999997
+  m_Offset: {x: -0.004111879, y: 0.21107307}
+  m_Size: {x: 0.51480836, y: 0.19956927}
+  m_Direction: 1
 --- !u!1 &2227995791990013284
 GameObject:
   m_ObjectHideFlags: 0
@@ -279,7 +280,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 349}
+  m_AnchoredPosition: {x: 170, y: 164}
   m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!225 &2808874490658813217
@@ -1011,9 +1012,9 @@ GameObject:
   - component: {fileID: 5442764387629797311}
   - component: {fileID: 3033527853120631681}
   - component: {fileID: 7002319586396045425}
-  - component: {fileID: 2508756911878764524}
   - component: {fileID: 6045999404289032419}
   - component: {fileID: 567066720922187454}
+  - component: {fileID: 4265397330243374498}
   m_Layer: 0
   m_Name: Plot
   m_TagString: Untagged
@@ -1113,7 +1114,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlotController
   havePlant: 0
   plantShow: {fileID: 7219907572443549491}
-  plantShowColl: {fileID: 1013726286893276056}
+  plantShowColl: {fileID: 2511079348958372664}
   plantData: {fileID: 0}
   tier: 0
   state: 0
@@ -1137,74 +1138,6 @@ MonoBehaviour:
   lifeWaterStackText: {fileID: 7430058674113217}
   progressBarHavestObj: {fileID: 4948160596486857159}
   progressBarHavest: {fileID: 5720949980338768334}
---- !u!60 &2508756911878764524
-PolygonCollider2D:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7574064724899847043}
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Density: 1
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_ForceSendLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ForceReceiveLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ContactCaptureLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_CallbackLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_IsTrigger: 0
-  m_UsedByEffector: 0
-  m_CompositeOperation: 0
-  m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
-  m_SpriteTilingProperty:
-    border: {x: 0, y: 0, z: 0, w: 0}
-    pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 4.733333, y: 4.4}
-    newSize: {x: 4.733333, y: 4.4}
-    adaptiveTilingThreshold: 0.5
-    drawMode: 0
-    adaptiveTiling: 0
-  m_AutoTiling: 0
-  m_Points:
-    m_Paths:
-    - - {x: 2.3666668, y: 0.26666668}
-      - {x: 2.3333335, y: 0.6666667}
-      - {x: 2.3666668, y: 0.8000001}
-      - {x: 2.3666668, y: 1.4666667}
-      - {x: 1.9333334, y: 1.8000001}
-      - {x: 1.2666668, y: 1.8000001}
-      - {x: 0.86666673, y: 1.4333334}
-      - {x: 0.7666667, y: 1.2}
-      - {x: 0.86666673, y: 0.8000001}
-      - {x: -1.0333334, y: 0.8000001}
-      - {x: -2.0666668, y: 0.40000004}
-      - {x: -2.3666668, y: 0.033333335}
-      - {x: -2.3666668, y: -0.6333334}
-      - {x: -2.0333335, y: -0.90000004}
-      - {x: -1.7, y: -1.1}
-      - {x: -1.1333334, y: -1.3333334}
-      - {x: -0.4666667, y: -1.4666667}
-      - {x: 0.5666667, y: -1.4666667}
-      - {x: 1.2666668, y: -1.3333334}
-      - {x: 2.0333335, y: -0.9333334}
-      - {x: 2.3666668, y: -0.53333336}
-  m_UseDelaunayMesh: 1
 --- !u!50 &6045999404289032419
 Rigidbody2D:
   serializedVersion: 5
@@ -1254,6 +1187,86 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!60 &4265397330243374498
+PolygonCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7574064724899847043}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 128
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 128
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0.5, y: 0.5}
+    oldSize: {x: 4.733333, y: 4.4}
+    newSize: {x: 4.733333, y: 4.4}
+    adaptiveTilingThreshold: 0.5
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Points:
+    m_Paths:
+    - - {x: 2.3666668, y: 1.3666668}
+      - {x: 2.1333334, y: 1.7}
+      - {x: 1.9000001, y: 1.8000001}
+      - {x: 1.3333334, y: 1.8000001}
+      - {x: 1.1333334, y: 1.6666667}
+      - {x: 0.90000004, y: 1.4000001}
+      - {x: 0.90000004, y: 0.86666673}
+      - {x: 0.7666667, y: 1.5666667}
+      - {x: 0.6666667, y: 1.6333334}
+      - {x: 0.53333336, y: 1.6666667}
+      - {x: 0.20000002, y: 1.3000001}
+      - {x: -0.16666667, y: 1.0666667}
+      - {x: -0.20000002, y: 0.9666667}
+      - {x: -0.36666667, y: 0.9333334}
+      - {x: -0.6333334, y: 1.1}
+      - {x: -0.73333335, y: 1.1333334}
+      - {x: -1.1, y: 0.8000001}
+      - {x: -1.3666668, y: 1.4333334}
+      - {x: -1.6333334, y: 1.3000001}
+      - {x: -1.9000001, y: 0.70000005}
+      - {x: -2.2, y: 0.6666667}
+      - {x: -2.3000002, y: 0.5666667}
+      - {x: -2.3666668, y: 0.3}
+      - {x: -2.3666668, y: -0.53333336}
+      - {x: -2.3333335, y: -0.6}
+      - {x: -2.0333335, y: -0.90000004}
+      - {x: -1.7, y: -1.1}
+      - {x: -1.1333334, y: -1.3333334}
+      - {x: -0.4666667, y: -1.4666667}
+      - {x: 0.5666667, y: -1.4666667}
+      - {x: 1.2666668, y: -1.3333334}
+      - {x: 2.0666668, y: -0.9333334}
+      - {x: 2.3666668, y: -0.53333336}
+  m_UseDelaunayMesh: 1
 --- !u!1 &7813210892685076866
 GameObject:
   m_ObjectHideFlags: 0

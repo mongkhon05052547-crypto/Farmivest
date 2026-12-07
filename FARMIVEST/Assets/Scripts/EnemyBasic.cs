@@ -121,18 +121,25 @@ public class EnemyBasic : MonoBehaviour, IPointerDownHandler, IPointerUpHandler
 
     public void OnPointerUp(PointerEventData eventData)
     {
-        if (coProgressHoldHavest != null)
+        if (canHarvest)
         {
-            StopCoroutine(coProgressHoldHavest);
-            coProgressHoldHavest = null;
-            progressBarHavestObj.SetActive(false);
-        }
-
-        if (onGrinder)
-        {
-            if (GameManager.Instance.griCtrl.RequestAddTargetCreateLifeWater())
+            if (coProgressHoldHavest != null)
             {
-                Destroy(gameObject);
+                StopCoroutine(coProgressHoldHavest);
+                coProgressHoldHavest = null;
+                progressBarHavestObj.SetActive(false);
+            }
+
+            if (onGrinder)
+            {
+                if (GameManager.Instance.griCtrl.RequestAddTargetCreateLifeWater())
+                {
+                    Destroy(gameObject);
+                }
+                else
+                {
+                    transform.position = pointDie;
+                }
             }
             else
             {

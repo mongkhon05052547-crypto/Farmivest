@@ -149,7 +149,7 @@ public class GameManager : MonoBehaviour
         {
             GameObject _plantShow = Instantiate(currentPlotSelect.plantShow.gameObject, currentPlotSelect.plantShow.transform.position,
             currentPlotSelect.plantShow.transform.localRotation);
-            _plantShow.transform.localScale = new Vector3(1, 1, 1);
+            _plantShow.transform.localScale = new Vector3(0.7244626f, 0.7244626f, 0.7244626f);
             harvestCtr.AddPointHavest(currentPlotSelect.GetRealPointHavest());
             currentPlotSelect.plantShow.sprite = null;
             currentPlotSelect.havePlant = false;
@@ -219,8 +219,13 @@ public class GameManager : MonoBehaviour
     {
         for (int i = 0; i < allPlot.Count; i++)
         {
+            allPlot[i].gameObject.SetActive(false);
+        }
+        for (int i = 0; i < allPlot.Count; i++)
+        {
             allPlot[i].gameObject.SetActive(true);
         }
+
     }
 
     public void OpentPlotHavePlants()
