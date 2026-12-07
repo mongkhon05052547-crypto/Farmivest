@@ -27,7 +27,7 @@ public class SetUpPlotInStartRoundController : MonoBehaviour
     [SerializeField] int stepUpSeedTire = 6;
 
     [Header("TitleQ")]
-    [SerializeField] GameObject titleQuestPanal;
+    [SerializeField] public GameObject titleQuestPanal;
     [SerializeField] TMP_Text countSeedHave;
 
     void Awake()
@@ -39,6 +39,7 @@ public class SetUpPlotInStartRoundController : MonoBehaviour
     {
         GameManager.Instance.ChangeMainUiPanal(MainUiState.Planding);
         rndSeed_Panal.SetActive(true);
+        titleQuestPanal.SetActive(false);
         GameManager.Instance.enemyCanMove = false;
     }
 

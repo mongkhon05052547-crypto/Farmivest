@@ -11,6 +11,7 @@ public class PlantDataController : MonoBehaviour
 {
     [Header("Debuff")]
     [SerializeField] GameObject debuffPanal;
+
     [Header("PlantData")]
     [SerializeField] GameObject plantDataPanal;
     [SerializeField] TMP_Text namePlantText;
@@ -42,6 +43,7 @@ public class PlantDataController : MonoBehaviour
     [SerializeField] int nowSeedTierSelect;
     [Header("AllPlantData")]
     [SerializeField] public PlantData[] allPlantDatas;
+    [SerializeField] GameObject toolsPanal;
 
 #if UNITY_EDITOR
     [ContextMenu("Get All Plant Datas")]
@@ -79,6 +81,7 @@ public class PlantDataController : MonoBehaviour
     {
         ResetAllPanal();
         seedSelectPanal.SetActive(true);
+        toolsPanal.SetActive(false);
     }
 
     public void PlantSeed(int _seedIndex)
@@ -136,6 +139,7 @@ public class PlantDataController : MonoBehaviour
                 seedListBtn[i].gameObject.SetActive(false);
                 haveSeedTier[i] = 0;
                 seedIconList[i].sprite = GameManager.Instance.seedLV123List[0];
+                GameManager.Instance.plandingCtrl.UpdatePlandingSeedHave();
                 if (GetCurrentNowHaveSeed() == 0)
                 {
                     GameManager.Instance.StartGamePlayAfterPlanding();
@@ -152,6 +156,7 @@ public class PlantDataController : MonoBehaviour
         ResetAllPanal();
         plantDataPanal.SetActive(true);
         UpdateAllPlantDataText();
+        toolsPanal.SetActive(true);
     }
 
     // ฟังก์ชันสั่งอัปเดตข้อมูลทั้งหมด

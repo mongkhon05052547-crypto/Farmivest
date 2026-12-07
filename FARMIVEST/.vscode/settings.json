@@ -67,5 +67,6 @@
         "*.sln": "*.csproj",
         "*.slnx": "*.csproj"
     },
-    "dotnet.defaultSolution": "FARMIVEST.slnx"
+    "dotnet.defaultSolution": "FARMIVEST.slnx",
+    "dotnet.projects.enableFileBasedPrograms": false
 }
