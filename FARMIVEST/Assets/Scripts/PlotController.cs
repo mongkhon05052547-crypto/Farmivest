@@ -54,6 +54,7 @@ public class PlotController : MonoBehaviour, IPointerDownHandler, IPointerUpHand
     #region MouseUp
     public void OnPointerUp(PointerEventData eventData)
     {
+        if (eventData.button != PointerEventData.InputButton.Left) return;
         if (progressHoldHavest != null)
         {
             StopCoroutine(progressHoldHavest);
@@ -288,6 +289,7 @@ public class PlotController : MonoBehaviour, IPointerDownHandler, IPointerUpHand
     #region MouseDown
     public void OnPointerDown(PointerEventData eventData)
     {
+        if (eventData.button != PointerEventData.InputButton.Left) return;
         if (!havePlant) return;
         progressHoldHavest = StartCoroutine(CountDelayHoldHavest());
     }
@@ -335,7 +337,7 @@ public class PlotController : MonoBehaviour, IPointerDownHandler, IPointerUpHand
         plantOnHavestPoint = true;
     }
 
-     void OnTriggerExit2D(Collider2D collision)
+    void OnTriggerExit2D(Collider2D collision)
     {
         plantOnHavestPoint = false;
     }

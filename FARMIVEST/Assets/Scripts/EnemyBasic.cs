@@ -107,6 +107,7 @@ public class EnemyBasic : MonoBehaviour, IPointerDownHandler
 
     public void OnPointerDown(PointerEventData eventData)
     {
+        if (eventData.button != PointerEventData.InputButton.Left) return;
         coSlowMove = StartCoroutine(DelaySlowFromPlayerHit());
         hitEffect.SetActive(false);
         hitEffect.transform.localScale = new Vector3(Random.Range(0.5f, 1), Random.Range(0.5f, 1), Random.Range(0.5f, 1));
