@@ -18,6 +18,7 @@ public class SetUpPlotInStartRoundController : MonoBehaviour
     [SerializeField] GameObject showReceiveSeed;
     [SerializeField] GameObject nodeShowIconAllSeedGet;
     [SerializeField] List<Image> iconSeed;
+    [SerializeField] List<GameObject> iconSeedNode;
     public float delayShowReceiveSeed = 5;
 
     [Header("StatSeed")]
@@ -30,9 +31,13 @@ public class SetUpPlotInStartRoundController : MonoBehaviour
     [SerializeField] public GameObject titleQuestPanal;
     [SerializeField] TMP_Text countSeedHave;
 
+    [Space]
+    [SerializeField] Button skipShowReceiveSeed;
+
     void Awake()
     {
         getRndSeedBtn.onClick.AddListener(OnClickGetSeed);
+        skipShowReceiveSeed.onClick.AddListener(EndShowReceiveSeed);
     }
 
     public void StartPlandingState()
@@ -62,7 +67,7 @@ public class SetUpPlotInStartRoundController : MonoBehaviour
         }
         countLvGame++;
 
-        foreach (Image _mgS in iconSeed)
+        foreach (GameObject _mgS in iconSeedNode)
         {
             _mgS.gameObject.SetActive(false);
         }
@@ -70,7 +75,7 @@ public class SetUpPlotInStartRoundController : MonoBehaviour
         bool upgradedThisRun = false;
         for (int i = 0; i < currentMaxSeed; i++)
         {
-            iconSeed[i].gameObject.SetActive(true);
+            iconSeedNode[i].gameObject.SetActive(true);
             iconSeed[i].sprite = GameManager.Instance.seedLV123List[statSeedGet[i] - 1];
             GameManager.Instance.plantDataCtr.AddSeed(GameManager.Instance.ChangeIntToSeedTier(statSeedGet[i]));
             countAddSeed = (countAddSeed + 1) % stepUpSeedTire;
@@ -95,6 +100,11 @@ public class SetUpPlotInStartRoundController : MonoBehaviour
             }
         }
         yield return new WaitForSeconds(delayShowReceiveSeed);
+        EndShowReceiveSeed();
+    }
+
+    void EndShowReceiveSeed()
+    {
         showReceiveSeed.SetActive(false);
         titleQuestPanal.SetActive(true);
         UpdatePlandingSeedHave();
@@ -111,7 +121,8 @@ public class SetUpPlotInStartRoundController : MonoBehaviour
     {
         for (int i = 0; i < nodeShowIconAllSeedGet.transform.childCount; i++)
         {
-            iconSeed.Add(nodeShowIconAllSeedGet.transform.GetChild(i).GetComponent<Image>());
+            iconSeedNode.Add(nodeShowIconAllSeedGet.transform.GetChild(i).gameObject);
+            iconSeed.Add(iconSeedNode[i].transform.GetChild(1).GetComponent<Image>());
         }
     }
 

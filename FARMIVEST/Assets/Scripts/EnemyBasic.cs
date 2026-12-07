@@ -2,8 +2,10 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.EventSystems;
+using UnityEngine.InputSystem;
+using UnityEngine.UI;
 
-public class EnemyBasic : MonoBehaviour, IPointerDownHandler
+public class EnemyBasic : MonoBehaviour, IPointerDownHandler, IPointerUpHandler
 {
     [SerializeField] Animator anim;
     [SerializeField] float dieAnimation;
@@ -16,7 +18,20 @@ public class EnemyBasic : MonoBehaviour, IPointerDownHandler
     public float delayDoDamage;
     public float delayNextDoDamage;
 
+
+    #region Die
     bool isDie;
+    bool onGrinder;
+    bool canHarvest;
+    Coroutine coProgressHoldHavest;
+    [Header("Die")]
+    [SerializeField] bool onHoldHavest;
+    [Header("Effect Havest Bar")]
+    [SerializeField] GameObject progressBarHavestObj;
+    [SerializeField] Image progressBarHavest;
+
+    Vector3 pointDie;
+    #endregion
 
     PlotController target;
 
@@ -41,9 +56,9 @@ public class EnemyBasic : MonoBehaviour, IPointerDownHandler
             if (GameManager.Instance.allPlot[i].havePlant == true)
             {
                 _pltC.Add(GameManager.Instance.allPlot[i]);
-                Debug.Log(GameManager.Instance.allPlot[i].name);
             }
         }
+        if (_pltC.Count == 0) return;
         target = _pltC[Random.Range(0, _pltC.Count)];
         StartCoroutine(MoveToPlant());
         Flip();
@@ -104,41 +119,105 @@ public class EnemyBasic : MonoBehaviour, IPointerDownHandler
         StartCoroutine(LoopAttack());
     }
 
+    public void OnPointerUp(PointerEventData eventData)
+    {
+        if (coProgressHoldHavest != null)
+        {
+            StopCoroutine(coProgressHoldHavest);
+            coProgressHoldHavest = null;
+            progressBarHavestObj.SetActive(false);
+        }
+
+        if (onGrinder)
+        {
+            if (GameManager.Instance.griCtrl.RequestAddTargetCreateLifeWater())
+            {
+                Destroy(gameObject);
+            }
+            else
+            {
+                transform.position = pointDie;
+            }
+        }
+    }
 
     public void OnPointerDown(PointerEventData eventData)
     {
         if (eventData.button != PointerEventData.InputButton.Left) return;
-        coSlowMove = StartCoroutine(DelaySlowFromPlayerHit());
-        hitEffect.SetActive(false);
-        hitEffect.transform.localScale = new Vector3(Random.Range(0.5f, 1), Random.Range(0.5f, 1), Random.Range(0.5f, 1));
-        hitEffect.SetActive(true);
-        currentHp--;
-        if (currentHp <= 0 && !isDie)
+        if (!isDie)
         {
-            isDie = true;
-            StopAllCoroutines();
-            StartCoroutine(CoCallDie());
+            coSlowMove = StartCoroutine(DelaySlowFromPlayerHit());
+            hitEffect.SetActive(false);
+            hitEffect.transform.localScale = new Vector3(Random.Range(0.5f, 1), Random.Range(0.5f, 1), Random.Range(0.5f, 1));
+            hitEffect.SetActive(true);
+            currentHp--;
+            if (currentHp <= 0 && !isDie)
+            {
+                isDie = true;
+                StopAllCoroutines();
+                StartCoroutine(CoCallDie());
+            }
+        }
+        else
+        {
+            if (!canHarvest) return;
+            coProgressHoldHavest = StartCoroutine(CountDelayHoldHavest());
         }
     }
 
+
     IEnumerator DelaySlowFromPlayerHit()
     {
-
         yield return new WaitForSeconds(2);
     }
-
 
     IEnumerator CoCallDie()
     {
         anim.SetTrigger("Die");
         yield return new WaitForSeconds(dieAnimation);
         GameManager.Instance.spawnEnCtr.CallEnemyDie();
-        GameManager.Instance.toolsCtr.AddLifeWater(1);
-        Destroy(this.gameObject);
+        pointDie = transform.position;
+        StopAllCoroutines();
+        canHarvest = true;
     }
 
-    void OnDestroy()
+
+    #region Die
+    IEnumerator CountDelayHoldHavest()
     {
-        StopAllCoroutines();
+        yield return new WaitForSeconds(0f);
+
+        progressBarHavestObj.SetActive(true);
+        float _time = 0;
+        while (_time < 1f)
+        {
+            _time += Time.deltaTime;
+            progressBarHavest.fillAmount = _time / 1f;
+            yield return null;
+        }
+        onHoldHavest = true;
+        progressBarHavestObj.SetActive(false);
+
+        while (onHoldHavest)
+        {
+            Vector2 mouseScreenPos = Mouse.current.position.ReadValue();
+            // 2. แปลงเป็นพิกัดในเกมผ่านกล้อง Main Camera
+            Vector3 worldPos = Camera.main.ScreenToWorldPoint(mouseScreenPos);
+            worldPos.z = 0f; // ล็อคแกน Z ไว้ที่ 0 ให้ตรงกับระนาบ 2D
+                             // 3. ย้ายตำแหน่งเมาส์ Sprite
+            transform.position = worldPos;
+            yield return null;
+        }
     }
+
+    void OnTriggerEnter2D(Collider2D collision)
+    {
+        onGrinder = true;
+    }
+
+    void OnTriggerExit2D(Collider2D collision)
+    {
+        onGrinder = false;
+    }
+    #endregion
 }

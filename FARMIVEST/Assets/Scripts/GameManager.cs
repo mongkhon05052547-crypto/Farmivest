@@ -28,6 +28,7 @@ public class GameManager : MonoBehaviour
     public EventStarterHowToPlayEventController eventStarterCtr;
     public SpawnEnemyController spawnEnCtr;
     public SetUpPlotInStartRoundController plandingCtrl;
+    public GrinderController griCtrl;
 
     [Header("CinemachineCamera")]
     [SerializeField] CinemachineCamera vcamMain;

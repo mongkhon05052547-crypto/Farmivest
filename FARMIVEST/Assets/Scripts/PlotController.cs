@@ -8,8 +8,8 @@ using UnityEngine.UI;
 public class PlotController : MonoBehaviour, IPointerDownHandler, IPointerUpHandler
 {
     [SerializeField] public bool havePlant;
-    [Header("Plant")]
     [Space]
+    [Header("Plant")]
     [SerializeField] public SpriteRenderer plantShow;
     [SerializeField] Collider2D plantShowColl;
     [Header("Stat")]

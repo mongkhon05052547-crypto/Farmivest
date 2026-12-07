@@ -22,5 +22,6 @@ public class StarterTestGame : MonoBehaviour
         }
         
         GameManager.Instance.plandingCtrl.delayShowReceiveSeed = 0.5f;
+        GameManager.Instance.griCtrl.durationCreateLiftWater = 0.5f;
     }
 }

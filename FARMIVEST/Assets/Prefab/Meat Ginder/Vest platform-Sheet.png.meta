@@ -58,18 +58,18 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
-    wrapU: 1
-    wrapV: 1
-    wrapW: 1
+    wrapU: 0
+    wrapV: 0
+    wrapW: 0
   nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
   spriteMode: 2
   spriteExtrude: 1
-  spriteMeshType: 1
+  spriteMeshType: 0
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
   spritePixelsToUnits: 100
@@ -117,6 +117,32 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
     sprites:
@@ -124,19 +150,19 @@ TextureImporter:
       name: Vest platform-Sheet_0
       rect:
         serializedVersion: 2
-        x: 8
-        y: 2
-        width: 184
-        height: 177
+        x: 0
+        y: 0
+        width: 200
+        height: 250
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: b03b43cc5cc3f4cd0800000000000000
+      spriteID: dc5bfc04dc1383643a1c712bb853d8e1
       internalID: -2571770041973034229
       vertices: []
       indices: 
@@ -146,19 +172,19 @@ TextureImporter:
       name: Vest platform-Sheet_1
       rect:
         serializedVersion: 2
-        x: 208
-        y: 2
-        width: 184
-        height: 169
+        x: 200
+        y: 0
+        width: 200
+        height: 250
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 1367528a6dc89a640800000000000000
+      spriteID: bb4e0199b14176e498e3b8de8b1aa637
       internalID: 5091755707290973745
       vertices: []
       indices: 
@@ -168,19 +194,19 @@ TextureImporter:
       name: Vest platform-Sheet_2
       rect:
         serializedVersion: 2
-        x: 408
-        y: 2
-        width: 184
-        height: 158
+        x: 400
+        y: 0
+        width: 200
+        height: 250
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 1909f156bbacfdfa0800000000000000
+      spriteID: 4ea948bf7cadc864095e79030c4a7a19
       internalID: -5773673291061423983
       vertices: []
       indices: 
@@ -190,19 +216,19 @@ TextureImporter:
       name: Vest platform-Sheet_3
       rect:
         serializedVersion: 2
-        x: 608
-        y: 2
-        width: 184
-        height: 154
+        x: 600
+        y: 0
+        width: 200
+        height: 250
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: bc11ffc84fe3aafe0800000000000000
+      spriteID: 596e57f1c84e30e47b7fb88e61f4d3f1
       internalID: -1177059132545494581
       vertices: []
       indices: 
@@ -212,19 +238,19 @@ TextureImporter:
       name: Vest platform-Sheet_4
       rect:
         serializedVersion: 2
-        x: 808
-        y: 2
-        width: 184
-        height: 154
+        x: 800
+        y: 0
+        width: 200
+        height: 250
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 9f2a788c6a79140a0800000000000000
+      spriteID: c19ea1674dea6a2459f1b5913f7bb416
       internalID: -6899066411570191623
       vertices: []
       indices: 
@@ -234,19 +260,19 @@ TextureImporter:
       name: Vest platform-Sheet_5
       rect:
         serializedVersion: 2
-        x: 1008
-        y: 2
-        width: 184
-        height: 158
+        x: 1000
+        y: 0
+        width: 200
+        height: 250
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: ca378258880539040800000000000000
+      spriteID: 6ea5c44f608df2d43a6a7072acaa0edf
       internalID: 4653151387283649452
       vertices: []
       indices: 
@@ -256,19 +282,19 @@ TextureImporter:
       name: Vest platform-Sheet_6
       rect:
         serializedVersion: 2
-        x: 1208
-        y: 2
-        width: 184
-        height: 169
+        x: 1200
+        y: 0
+        width: 200
+        height: 250
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 0ae72c28954026750800000000000000
+      spriteID: bc2ad80950823fd4f9b231b0a4439c4b
       internalID: 6296600011509759648
       vertices: []
       indices: 
@@ -278,19 +304,19 @@ TextureImporter:
       name: Vest platform-Sheet_7
       rect:
         serializedVersion: 2
-        x: 1408
-        y: 2
-        width: 184
-        height: 177
+        x: 1400
+        y: 0
+        width: 200
+        height: 250
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: dabe298becaa3ba50800000000000000
+      spriteID: 91c635923142eb347a4fc91f73ea2656
       internalID: 6535755289081342893
       vertices: []
       indices: 
@@ -300,7 +326,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 92cb4840698f30648aaae80ad2524536
     internalID: 0
     vertices: []
     indices: 
@@ -308,7 +334,9 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":200.0,"y":250.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       Vest platform-Sheet_0: -2571770041973034229
       Vest platform-Sheet_1: 5091755707290973745
