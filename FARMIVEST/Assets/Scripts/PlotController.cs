@@ -335,6 +335,11 @@ public class PlotController : MonoBehaviour, IPointerDownHandler, IPointerUpHand
         plantOnHavestPoint = true;
     }
 
+     void OnTriggerExit2D(Collider2D collision)
+    {
+        plantOnHavestPoint = false;
+    }
+
     public int GetRealPointHavest()
     {
         SeedTier _currentSelect = (SeedTier)System.Enum.GetValues(typeof(SeedTier)).GetValue(tier - 1);

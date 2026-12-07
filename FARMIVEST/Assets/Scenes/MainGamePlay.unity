@@ -3406,9 +3406,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ea71b582a94e19b4e9ce75307be3f44f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpawnEnemyController
-  positionSpawnEnemy:
+  positionSpawnEnemyLeft:
   - {fileID: 1933592997}
   - {fileID: 1645846696}
+  positionSpawnEnemyRight:
   - {fileID: 474309395}
   - {fileID: 1788754218}
   enemyPrefab: {fileID: 1442529510301904817, guid: 7116c6b74473220429d668d097b4217f, type: 3}
@@ -21341,7 +21342,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1645846697}
   m_Layer: 0
-  m_Name: PointSpawn1 (1)
+  m_Name: PointSpawnLeftDown
   m_TagString: Untagged
   m_Icon: {fileID: -5938655980376293919, guid: 0000000000000000d000000000000000, type: 0}
   m_NavMeshLayer: 0
@@ -26088,7 +26089,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1933592998}
   m_Layer: 0
-  m_Name: PointSpawn1
+  m_Name: PointSpawnLeftTop
   m_TagString: Untagged
   m_Icon: {fileID: -5938655980376293919, guid: 0000000000000000d000000000000000, type: 0}
   m_NavMeshLayer: 0

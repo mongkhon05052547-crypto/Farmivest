@@ -41,12 +41,8 @@ public class EnemyBasic : MonoBehaviour, IPointerDownHandler
             if (GameManager.Instance.allPlot[i].havePlant == true)
             {
                 _pltC.Add(GameManager.Instance.allPlot[i]);
+                Debug.Log(GameManager.Instance.allPlot[i].name);
             }
-        }
-        if (_pltC.Count <= 0)
-        {
-            StartCoroutine(CoCallDie());
-            return;
         }
         target = _pltC[Random.Range(0, _pltC.Count)];
         StartCoroutine(MoveToPlant());

@@ -3,7 +3,8 @@ using UnityEngine;
 
 public class SpawnEnemyController : MonoBehaviour
 {
-    [SerializeField] GameObject[] positionSpawnEnemy;
+    [SerializeField] GameObject[] positionSpawnEnemyLeft;
+    [SerializeField] GameObject[] positionSpawnEnemyRight;
     [SerializeField] GameObject enemyPrefab;
     [SerializeField] int countHaveEnemy;
     // [SerializeField] int amountEnemyRegister;
@@ -15,11 +16,23 @@ public class SpawnEnemyController : MonoBehaviour
     IEnumerator DelaySpawn(int _amountEmemy)
     {
         int _countRoundSpawn = 0;
+        Vector3 _positionSpawn = Vector3.zero;
         for (int i = 0; i < _amountEmemy; i++)
         {
-            Instantiate(enemyPrefab,
-                    positionSpawnEnemy[Random.Range(0, positionSpawnEnemy.Length)].transform.position,
-                    enemyPrefab.transform.rotation);
+
+            if (Random.Range(1, 3) == 1)
+            {
+                _positionSpawn = new Vector3(positionSpawnEnemyLeft[0].transform.position.x,
+                Random.Range(positionSpawnEnemyLeft[0].transform.position.y, positionSpawnEnemyLeft[1].transform.position.y),
+                positionSpawnEnemyLeft[1].transform.position.z);
+            }
+            else
+            {
+                _positionSpawn = new Vector3(positionSpawnEnemyRight[0].transform.position.x,
+                Random.Range(positionSpawnEnemyRight[0].transform.position.y, positionSpawnEnemyRight[1].transform.position.y),
+                positionSpawnEnemyRight[1].transform.position.z);
+            }
+            Instantiate(enemyPrefab, _positionSpawn, enemyPrefab.transform.rotation);
             countHaveEnemy++;
             _countRoundSpawn++;
             yield return new WaitForSeconds(1);

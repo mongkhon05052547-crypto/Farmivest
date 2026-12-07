@@ -83,15 +83,16 @@ public class GameManager : MonoBehaviour
 
     public void ZoomToPlot(GameObject _targetZoom)
     {
+        ResetUiZone();
         OffAllCam();
         vcamZoom.gameObject.SetActive(true);
         vcamZoom.Target.TrackingTarget = _targetZoom.transform;
-        ResetUiZone();
         StartCoroutine(DelayOpenUiDataInPlot(true));
     }
 
     IEnumerator DelayOpenUiDataInPlot(bool _input)
     {
+        canPlant = false;
         yield return new WaitForSeconds(0.7f);
         if (_input)
         {
@@ -99,8 +100,17 @@ public class GameManager : MonoBehaviour
         }
         else
         {
-            mainGamePlayUiPanal.SetActive(true);
+            if (enemyCanMove)
+            {
+                mainGamePlayUiPanal.SetActive(true);
+            }
+            else
+            {
+                plandingStatePabal.SetActive(true);
+                plandingCtrl.titleQuestPanal.SetActive(true);
+            }
         }
+        canPlant = true;
     }
 
     void OffAllCam()
