@@ -2221,10 +2221,7 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 2112709004553273804, guid: 2f34f2f4d13058946bcb1b1098719e27, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1799878717}
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 3172115429370581822, guid: 2f34f2f4d13058946bcb1b1098719e27, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 0}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 2f34f2f4d13058946bcb1b1098719e27, type: 3}
 --- !u!4 &151637486 stripped
 Transform:
@@ -31021,6 +31018,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7002319586396045425, guid: 86456386af4ba1f4e80a71eb683a8fe3, type: 3}
+      propertyPath: delayHoldHavest
+      value: 0.5
+      objectReference: {fileID: 0}
     - target: {fileID: 7574064724899847043, guid: 86456386af4ba1f4e80a71eb683a8fe3, type: 3}
       propertyPath: m_Name
       value: Plot (0)
@@ -31121,10 +31122,7 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 3172115429370581822, guid: 2f34f2f4d13058946bcb1b1098719e27, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 0}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 2f34f2f4d13058946bcb1b1098719e27, type: 3}
 --- !u!4 &6828017741614219229 stripped
 Transform:

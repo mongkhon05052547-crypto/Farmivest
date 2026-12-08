@@ -45,6 +45,9 @@ public class PlotController : MonoBehaviour, IPointerDownHandler, IPointerUpHand
 
     Coroutine progressAddWarterLife;
     Coroutine progressHoldHavest;
+
+    [Header("Setting")]
+    [SerializeField]float delayHoldHavest;
     void Awake()
     {
         imprintQusets = new ImprintQusets[3];
@@ -296,7 +299,7 @@ public class PlotController : MonoBehaviour, IPointerDownHandler, IPointerUpHand
 
     IEnumerator CountDelayHoldHavest()
     {
-        yield return new WaitForSeconds(0.1f);
+        yield return new WaitForSeconds(delayHoldHavest);
         onHoldHavest = true;
         GameManager.Instance.currentPlotSelect = this;
         if (state != 4)
