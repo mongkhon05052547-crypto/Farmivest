@@ -1138,6 +1138,7 @@ MonoBehaviour:
   lifeWaterStackText: {fileID: 7430058674113217}
   progressBarHavestObj: {fileID: 4948160596486857159}
   progressBarHavest: {fileID: 5720949980338768334}
+  delayHoldHavest: 0.5
 --- !u!50 &6045999404289032419
 Rigidbody2D:
   serializedVersion: 5
