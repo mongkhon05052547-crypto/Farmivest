@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using TMPro;
 using Unity.Cinemachine;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
 public enum ImprintQusets
@@ -142,6 +143,7 @@ public class GameManager : MonoBehaviour
         plandingCtrl.StartPlandingState();
     }
 
+    #region Havest
     void ConfirmHavest(bool _valu)
     {
         panalConfirmHavestObj.SetActive(false);
@@ -150,26 +152,32 @@ public class GameManager : MonoBehaviour
             GameObject _plantShow = Instantiate(currentPlotSelect.plantShow.gameObject, currentPlotSelect.plantShow.transform.position,
             currentPlotSelect.plantShow.transform.localRotation);
             _plantShow.transform.localScale = new Vector3(0.7244626f, 0.7244626f, 0.7244626f);
-            harvestCtr.AddPointHavest(currentPlotSelect.GetRealPointHavest());
+            harvestCtr.AddPointHavest(currentPlotSelect.GetRealPointHavest(), _plantShow);
             currentPlotSelect.plantShow.sprite = null;
             currentPlotSelect.havePlant = false;
-            bool _havePlant = false;
-            for (int i = 0; i < allPlot.Count; i++)
-            {
-                if (allPlot[i].havePlant)
-                {
-                    _havePlant = true;
-                    break;
-                }
-            }
-            if (!_havePlant)
-            {
-                plandingCtrl.StartPlandingState();
-            }
+            CheckHavePlantInPlot();
         }
         currentPlotSelect.ResetPlantPosition();
         currentPlotSelect = null;
     }
+
+    public void CheckHavePlantInPlot()
+    {
+        bool _havePlant = false;
+        for (int i = 0; i < allPlot.Count; i++)
+        {
+            if (allPlot[i].havePlant)
+            {
+                _havePlant = true;
+                break;
+            }
+        }
+        if (!_havePlant)
+        {
+            plandingCtrl.StartPlandingState();
+        }
+    }
+    #endregion
 
     public int GetSeedTierIndex(SeedTier _tier)
     {
@@ -280,4 +288,10 @@ public class GameManager : MonoBehaviour
         }
     }
     #endregion
+
+
+    public void ResetGame()
+    {
+        SceneManager.LoadScene(0);
+    }
 }

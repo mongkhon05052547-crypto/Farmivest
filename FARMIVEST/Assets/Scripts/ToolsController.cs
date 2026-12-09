@@ -250,4 +250,14 @@ public class ToolsController : MonoBehaviour
         AddGlassShow(999999);
         AddHpPotion(999999);
     }
+
+    public void ResetAmountLifeWater()
+    {
+        //Change LifeWater To Point
+        for (int i = 0; i < amountLifeWater; i++)
+        {
+            Debug.Log("AAAAAAAAAAAAAAAAAAAA");
+            GameManager.Instance.harvestCtr.AddPointHavest(100);
+        }
+    }
 }

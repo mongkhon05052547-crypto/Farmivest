@@ -162,7 +162,7 @@ public class EnemyBasic : MonoBehaviour, IPointerDownHandler, IPointerUpHandler
             {
                 isDie = true;
                 StopAllCoroutines();
-                StartCoroutine(CoCallDie());
+                StartCoroutine(CoCallDie(false));
             }
         }
         else
@@ -178,16 +178,27 @@ public class EnemyBasic : MonoBehaviour, IPointerDownHandler, IPointerUpHandler
         yield return new WaitForSeconds(2);
     }
 
-    IEnumerator CoCallDie()
+    IEnumerator CoCallDie(bool _clear)
     {
         anim.SetTrigger("Die");
         yield return new WaitForSeconds(dieAnimation);
         GameManager.Instance.spawnEnCtr.CallEnemyDie();
         pointDie = transform.position;
         StopAllCoroutines();
-        canHarvest = true;
+        if (_clear)
+        {
+            Destroy(gameObject);
+        }
+        else
+        {
+            canHarvest = true;
+        }
     }
 
+    public void DieAndReset()
+    {
+        StartCoroutine(CoCallDie(true));
+    }
 
     #region Die
     IEnumerator CountDelayHoldHavest()

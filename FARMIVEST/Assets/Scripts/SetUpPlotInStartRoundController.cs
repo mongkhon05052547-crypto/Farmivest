@@ -34,14 +34,58 @@ public class SetUpPlotInStartRoundController : MonoBehaviour
     [Space]
     [SerializeField] Button skipShowReceiveSeed;
 
+    [Header("Boss")]
+    GameObject boos;
+    [Header("PlayerLife")]
+    [SerializeField] GameObject lifePlayerPanal;
+    [SerializeField] List<GameObject> lifePlayerImage;
+    [SerializeField] int currentPlayerLife;
     void Awake()
     {
         getRndSeedBtn.onClick.AddListener(OnClickGetSeed);
         skipShowReceiveSeed.onClick.AddListener(EndShowReceiveSeed);
+        currentPlayerLife = 3;
     }
 
     public void StartPlandingState()
     {
+        StartCoroutine(StartProgressEndRound());
+    }
+
+    IEnumerator StartProgressEndRound()
+    {
+        if (currentMaxSeed > 0)
+        {
+            //Remove Plant Havest
+            foreach (GameObject ap in GameManager.Instance.harvestCtr.allPlantHavest)
+            {
+                Destroy(ap.gameObject);
+            }
+            GameManager.Instance.harvestCtr.allPlantHavest.Clear();
+
+            if (GameManager.Instance.harvestCtr.countPlantCanHavest == currentMaxSeed)
+            {
+                //Pass
+                GameManager.Instance.WarningTextShow("Pass");
+            }
+            else
+            {
+                GameManager.Instance.toolsCtr.ResetAmountLifeWater();
+                GameManager.Instance.spawnEnCtr.ResetAllEnemy();
+                GameManager.Instance.WarningTextShow("Fail");
+                currentPlayerLife--;
+                lifePlayerImage[currentPlayerLife].SetActive(false);
+                yield return new WaitForSeconds(5f);
+                if (currentPlayerLife == 0)
+                {
+                    GameManager.Instance.WarningTextShow("GameOver");
+                    yield return new WaitForSeconds(5f);
+                    GameManager.Instance.ResetGame();
+                    yield break;
+                }
+            }
+        }
+        GameManager.Instance.harvestCtr.countPlantCanHavest = 0;
         GameManager.Instance.ChangeMainUiPanal(MainUiState.Planding);
         rndSeed_Panal.SetActive(true);
         titleQuestPanal.SetActive(false);

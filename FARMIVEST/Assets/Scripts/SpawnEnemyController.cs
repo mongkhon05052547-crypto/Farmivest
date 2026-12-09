@@ -1,4 +1,5 @@
 using System.Collections;
+using System.Collections.Generic;
 using UnityEngine;
 
 public class SpawnEnemyController : MonoBehaviour
@@ -7,7 +8,7 @@ public class SpawnEnemyController : MonoBehaviour
     [SerializeField] GameObject[] positionSpawnEnemyRight;
     [SerializeField] GameObject enemyPrefab;
     [SerializeField] int countHaveEnemy;
-    // [SerializeField] int amountEnemyRegister;
+    [SerializeField] List<EnemyBasic> currentEnemyHave;
 
     public void SpawnMonster()
     {
@@ -32,7 +33,7 @@ public class SpawnEnemyController : MonoBehaviour
                 Random.Range(positionSpawnEnemyRight[0].transform.position.y, positionSpawnEnemyRight[1].transform.position.y),
                 positionSpawnEnemyRight[1].transform.position.z);
             }
-            Instantiate(enemyPrefab, _positionSpawn, enemyPrefab.transform.rotation);
+            currentEnemyHave.Add(Instantiate(enemyPrefab, _positionSpawn, enemyPrefab.transform.rotation).GetComponent<EnemyBasic>());
             countHaveEnemy++;
             _countRoundSpawn++;
             yield return new WaitForSeconds(1);
@@ -59,4 +60,16 @@ public class SpawnEnemyController : MonoBehaviour
         StartCoroutine(DelaySpawn(_amountEnemyAdd));
     }
 
+
+    public void ResetAllEnemy()
+    {
+        foreach (EnemyBasic ceh in currentEnemyHave)
+        {
+            if (ceh != null)
+            {
+                ceh.DieAndReset();
+            }
+        }
+        currentEnemyHave.Clear();
+    }
 }

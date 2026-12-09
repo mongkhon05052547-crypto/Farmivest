@@ -80,6 +80,7 @@ public class PlantDataController : MonoBehaviour
     public void OpenSeedSelectPanalPanal()
     {
         ResetAllPanal();
+        checkPlantSeedPanal.SetActive(false);
         seedSelectPanal.SetActive(true);
         toolsPanal.SetActive(false);
     }

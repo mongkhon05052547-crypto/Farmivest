@@ -47,7 +47,7 @@ public class PlotController : MonoBehaviour, IPointerDownHandler, IPointerUpHand
     Coroutine progressHoldHavest;
 
     [Header("Setting")]
-    [SerializeField]float delayHoldHavest;
+    [SerializeField] float delayHoldHavest;
     void Awake()
     {
         imprintQusets = new ImprintQusets[3];
@@ -277,14 +277,20 @@ public class PlotController : MonoBehaviour, IPointerDownHandler, IPointerUpHand
     #region TakeDamage
     public void TakeDamage(int _damage)
     {
+        if (!havePlant) return;
         currentHp -= _damage;
         if (currentHp <= 0)
         {
+            if (GameManager.Instance.currentPlotSelect == this)
+            {
+                GameManager.Instance.ChangeMainUiPanal(MainUiState.MainGamePlay);
+            }
             StopAllCoroutines();
             progressBarLifeWaterObj.SetActive(false);
             havePlant = false;
             plantShow.sprite = null;
             currentLifeWaterStack = 0;
+            GameManager.Instance.CheckHavePlantInPlot();
         }
     }
     #endregion
